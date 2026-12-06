@@ -207,14 +207,14 @@ Akun berikut dibuat oleh `DatabaseSeeder.php` untuk pengujian lokal. Seluruh aku
 | Peran | Email | Kata Sandi |
 |---|---|---|
 | Administrator | `admin@campus.test` | `password` |
-| Dosen | `husaini@campus.test` | `password` |
-| Dosen | `kikye@campus.test` | `password` |
-| Dosen | `maulyanda@campus.test` | `password` |
-| Dosen | `sri@campus.test` | `password` |
-| Dosen | `rasudin@campus.test` | `password` |
-| Mahasiswa | `farel@mahasiswa.edu` | `password` |
-| Mahasiswa | `aisyah@mahasiswa.edu` | `password` |
-| Mahasiswa | `budi@mahasiswa.edu` | `password` |
+| Dosen | `dosen5@gmail.com` | `password` |
+| Dosen | `dosen4@gmail.com` | `password` |
+| Dosen | `dosen3@gmail.com` | `password` |
+| Dosen | `dosen2@gmail.com` | `password` |
+| Dosen | `Dosen1@gmail.com` | `password` |
+| Mahasiswa | `farel@gmail.com` | `password` |
+| Mahasiswa | `rijal@gmail.com` | `password` |
+| Mahasiswa | `rafif@gmail.com` | `password` |
 
 **Penting:** Akun tersebut hanya untuk demonstrasi lokal. Jangan menggunakan kata sandi bawaan ini pada server produksi. Ganti seluruh kata sandi sebelum aplikasi dipublikasikan.
 
@@ -275,35 +275,3 @@ elearning/
 ├── composer.json
 └── package.json
 ```
-
-## Catatan Fitur dan Pengembangan
-
-- Aplikasi saat ini memiliki tiga peran utama: administrator, dosen, dan mahasiswa.
-- Migration telah menyediakan struktur tabel untuk kuis dan forum diskusi. Namun, alur operasional pengerjaan kuis dan forum diskusi belum tersedia pada route dan controller yang diperiksa. Karena itu, kedua bagian tersebut belum dicantumkan sebagai fitur aktif.
-- Progres pembelajaran dicatat melalui mekanisme penyelesaian materi. Periksa kembali perilaku pemutakhiran progres video saat pengujian aplikasi.
-- Data awal dari seeder merupakan data contoh untuk demonstrasi, bukan data akademik resmi.
-- Sebelum digunakan secara luas, lakukan pengujian keamanan, validasi akses, pengelolaan file, dan kompatibilitas pada lingkungan server tujuan.
-
-## Keamanan
-
-- Jangan mengunggah file `.env` ke repository publik.
-- Pastikan `.env` masuk dalam `.gitignore`.
-- Jangan mengunggah password, application key, token, atau kredensial database.
-- Ganti kata sandi akun demo sebelum aplikasi dipublikasikan.
-- Gunakan `APP_DEBUG=false` pada lingkungan produksi.
-- Lakukan backup database dan berkas secara berkala.
-- Pastikan file yang dikumpulkan pengguna hanya dapat diakses oleh pihak yang berwenang.
-
-## Kontributor
-
-Project ini dikembangkan sebagai pemenuhan tugas **Ujian Akhir Semester (UAS)**.
-
-- Nama: *Isi nama penyusun*
-- NPM: *Isi NPM*
-- Program Studi: *Isi program studi*
-- Mata Kuliah: *Isi mata kuliah*
-- Institusi: *Isi nama universitas*
-
----
-
-**E-Learning Campus LMS** — Sistem pembelajaran berbasis web untuk mendukung pengelolaan kelas, materi, tugas, dan aktivitas akademik secara terintegrasi.
